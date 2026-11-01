@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-formosa-city-law",
+ "host": "sapl.formosa.go.leg.br",
+ "city": "Formosa",
+ "uf": "GO",
+ "code": "BR-GO-FORMOSA",
+ "slug": "brazil-formosa-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "formosa.go.leg.br",
+ "laws": true,
+ "norma": 414,
+ "ta": 3,
+ "lom_date": "1990-04-05",
+ "lom_year": 1990,
+ "lom_label": "Lei Orgânica do Município de Formosa, de 5 de abril de 1990",
+ "lom_title": "Lei Orgânica do Município de Formosa"
+}
