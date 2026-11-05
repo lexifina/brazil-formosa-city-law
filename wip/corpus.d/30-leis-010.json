@@ -1,0 +1,497 @@
+{
+ "country": {
+  "code": "BR-GO-FORMOSA",
+  "name": "Formosa",
+  "slug": "brazil-formosa-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Formosa (SAPL)",
+   "email": "sapl@formosa.go.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Formosa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.formosa.go.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Formosa, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.formosa.go.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Formosa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.formosa.go.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "9 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-01066": {
+   "label": "Lei nº 1.066, de 29 de maio de 2025",
+   "title": "Revoga o parágrafo único do art. 23 da Lei Ordinária Municipal nº 35 de 16 de dezembro de 2005; acrescenta o parágrafo 1º e 2º no art. 23 da Lei Ordinária Municipal nº 35 de 16 de dezembro de 2005.",
+   "kind": "law",
+   "enacted": "2025-05-29",
+   "published": "2025-05-29",
+   "url": "https://sapl.formosa.go.leg.br/norma/5732",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01063": {
+   "label": "Lei nº 1.063, de 29 de maio de 2025",
+   "title": "Institui o mês \"Abril Azul\" como o mês de conscientização sobre o Autismo no Município de Formosa, Goiás.",
+   "kind": "law",
+   "enacted": "2025-05-29",
+   "published": "2025-05-29",
+   "url": "https://sapl.formosa.go.leg.br/norma/5729",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01059": {
+   "label": "Lei nº 1.059, de 30 de abril de 2025",
+   "title": "Institui e inclui no Calendário Oficial de Festas e Comemorações do Município de Formosa a semana de conscientização sobre depressão infantil e na adolescência a ser comemorada na segunda semana do mês de maio.",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": "2025-04-30",
+   "url": "https://sapl.formosa.go.leg.br/norma/5725",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01053": {
+   "label": "Lei nº 1.053, de 11 de abril de 2025",
+   "title": "Institui e inclui no calendário de eventos esportivos do município de Formosa, a Corrida das Mães - Itiquira Run.",
+   "kind": "law",
+   "enacted": "2025-04-11",
+   "published": "2025-04-11",
+   "url": "https://sapl.formosa.go.leg.br/norma/5719",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01052": {
+   "label": "Lei nº 1.052, de 11 de abril de 2025",
+   "title": "Declara de Utilidade Pública Municipal o Clube de Atiradores, Caçadores e Colecionadores Itiquira de Formosa - CACCIF.",
+   "kind": "law",
+   "enacted": "2025-04-11",
+   "published": "2025-04-11",
+   "url": "https://sapl.formosa.go.leg.br/norma/5718",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01050": {
+   "label": "Lei nº 1.050, de 31 de março de 2025",
+   "title": "Dispõe sobre o reconhecimento da Feira da Moagem como patrimônio histórico, cultural e imaterial do município de Formosa-GO.",
+   "kind": "law",
+   "enacted": "2025-03-31",
+   "published": "2025-03-31",
+   "url": "https://sapl.formosa.go.leg.br/norma/5709",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01048": {
+   "label": "Lei nº 1.048, de 31 de março de 2025",
+   "title": "Autoriza aumento de quantitativo em cargo de Topógrafo que identifica, na Lei nº 986, de 28 de junho de 2024, que \"Reformula o Plano de Cargos, Carreiras e Vencimentos dos Servidores Efetivos do quadro funcional do Poder Executivo do Município de Formosa-GO e dá outras providências\", na forma que especifica.",
+   "kind": "law",
+   "enacted": "2025-03-31",
+   "published": "2025-03-31",
+   "url": "https://sapl.formosa.go.leg.br/norma/5707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01032": {
+   "label": "Lei nº 1.032, de 3 de fevereiro de 2025",
+   "title": "Dispõe sobre a autorização ao Poder Executivo Municipal para desafetação de área de uso comum do povo e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-03",
+   "published": "2025-02-03",
+   "url": "https://sapl.formosa.go.leg.br/norma/5688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-01027": {
+   "label": "Lei nº 1.027, de 17 de janeiro de 2025",
+   "title": "Altera dispositivos da Lei nº 950, de 29 de fevereiro de 2024, que \"Regulamenta as funções gratificadas de agente de contratação, equipe de apoio e pregoeiro da comissão de contratação da Câmara Municipal de Formosa.\"",
+   "kind": "law",
+   "enacted": "2025-01-17",
+   "published": "2025-01-17",
+   "url": "https://sapl.formosa.go.leg.br/norma/5670",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-01066",
+   "short": "Lei 1066/2025",
+   "title": "Lei nº 1.066, de 29 de maio de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5732",
+   "first_law": "lei-2025-01066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5732/1066-2025.pdf",
+     "sha256": "32e9ee68294f9d39dc95c85f390cee2d20323c7ba1673371e404de1556f24412",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.066, de 29 de maio de 2025.\nRevoga o parágrafo único do art. 23 da Lei Ordinária Municipal n.º 35 de 16 de dezembro de 2005;\nacrescenta o parágrafo 1º e 2º no art. 23 da Lei Ordinária Municipal n.º 35 de 16 de dezembro de 2005.\nProjeto de Lei Ordinária n.º 70/25, de autoria do Vereador Luiz Fernando Spíndola Lêdo, aprovado em 13 de maio de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O parágrafo único do artigo 23 da Lei Ordinária Municipal n.º 35 de 16 de dezembro de 2005 fica revogado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O artigo 23 da referida lei passa a vigorar com os seguintes parágrafos:\n§ 1º Não será exigida a padronização de cor única para os veículos utilizados na operação do serviço de transporte escolar particular, sendo permitido o uso de veículos com qualquer cor original de fábrica.\n§ 2º Excepcionalmente, a Superintendência Municipal de Trânsito poderá autorizar alterações nas características originais dos veículos, desde que respeitada a legislação aplicável e mediante justificativa prévia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 29 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.066, de 29 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01063",
+   "short": "Lei 1063/2025",
+   "title": "Lei nº 1.063, de 29 de maio de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5729",
+   "first_law": "lei-2025-01063",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5729/1063-2025.pdf",
+     "sha256": "5e9552246cf2d9b9275fa09f853a95c353da9204fcd9eded714ffc27daada0df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.063, de 29 de maio de 2025.\nInstitui o mês \"Abril Azul\" como o mês de conscientização sobre o Autismo no Município de Formosa, Goiás.\nProjeto de Lei Ordinária n.º 8/25, de autoria do Vereador Marcus Vinicius Moreira Viana, aprovado em 13 de maio de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído, no âmbito do Município de Formosa Goiás, o mês \"Abril Azul\", a ser celebrado anualmente durante todo mês de abril, dedicado a conscientização sobre o Transtorno do Especto Autista (TEA) .\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O \" Abril Azul\" tem como objetivos:\nI - promover a disseminação de informações sobre o TEA, visando a Redução do preconceito e à promoção de inclusão social;\nII - incentivar a realização de palestras, seminários, campanhas educativas e outras atividades que contribuam para a compensação e apoio às pessoas com autismo e seus familiares;\nIII - estimula a formação de profissionais da saúde, educação e áreas afins para o atendimento adequado às pessoas com TEA;\nIV - fomentar parcerias entre poder público e organizações não governamentais e a iniciativa privada para a realização de ações voltadas à comunidade autista.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Durante o Mês de \"Abril Azul\", o Poder Executivo fomentará, apoiar e incentivar a iluminação de prédios públicos o com a cor azul, simbolizando a conscientização sobre o autismo, além de outras ações alusivas ao tema.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As Atividades referentes ao \"Abril Azul\" serão desenvolvidas em conjunto com entidades representativas, associações de ensino e demais seguimentos da sociedade civil organizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Determina que as despesas decorrentes da aplicação desta Lei serão cobertas por dotações orçamentárias específicas, podendo ser suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 29 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.063, de 29 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01059",
+   "short": "Lei 1059/2025",
+   "title": "Lei nº 1.059, de 30 de abril de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5725",
+   "first_law": "lei-2025-01059",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5725/1059-2025.pdf",
+     "sha256": "604cb0c8c0467450748a94874f10a0634b50e03e911a9e269b9054b8ce23ab3d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.059, de 30 de abril de 2025.\nInstitui e inclui no Calendário Oficial de Festas e Comemorações do Município de Formosa a semana de conscientização sobre depressão infantil e na adolescência a ser comemorada na segunda semana do mês de maio.\nProjeto de Lei Ordinária n.º 60/25, de autoria do Vereador Valdson José da Silva, aprovado em 10 de abril de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui e inclui no Calendário Oficial de Festas e Comemorações do Município de Formosa a semana de conscientização sobre depressão infantil e na adolescência a ser comemorada na segunda semana do mês de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art 2º",
+       "kind": "article",
+       "text": "Art 2º A semana de conscientização sobre depressão infantil tem como objetivos:\nI - levar ao conhecimento da população a informação sobre a doença;\nII - orientação sobre o diagnóstico e o tratamento adequado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 30 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.059, de 30 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01053",
+   "short": "Lei 1053/2025",
+   "title": "Lei nº 1.053, de 11 de abril de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5719",
+   "first_law": "lei-2025-01053",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-11",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5719/1053-2025.pdf",
+     "sha256": "552af23f5c13203960ae8440679dcd5c7b12a866da2ad4ff819cd990e34a5336",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.053, de 11 de abril de 2025.\nInstitui e Inclui no calendário de eventos esportivos do município de Formosa, a Corrida das Mães - Itiquira Run.\nProjeto de Lei Ordinária n.º 65/25, de autoria do Vereador Jucie Batista do Nascimento e Valdson José da Silva, aprovado em 08 de abril de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui e inclui no calendário de eventos esportivos, no âmbito do Município de Formosa, a Corrida das Mães - Itiquira Run, a ser realizada anualmente no Dia das Mães.\nParágrafo único. A data ora instituída passará a constar no Calendário Oficial de Datas Comemorativas e Eventos no Município de Formosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo envidará esforços no sentido de articular, mobilizar, divulgar e promover o Evento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O evento tem como objetivo principal fomentar o Turismo Esportivo em Formosa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei poderá ser regulamentada, no que couber, baixando-se as normas que se fizerem necessárias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 11 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.053, de 11 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01052",
+   "short": "Lei 1052/2025",
+   "title": "Lei nº 1.052, de 11 de abril de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5718",
+   "first_law": "lei-2025-01052",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-11",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5718/1052-2025.pdf",
+     "sha256": "e085b0d59a1cb432fb7f0213c2138f3c244958f89a6596fc3353343cd00bb568",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.052, de 11 de abril de 2025.\nDeclara de Utilidade Pública Municipal o Clube de Atiradores, Caçadores e Colecionadores Itiquira de Formosa-CACCIF.\nProjeto de Lei Ordinária n.º 64/25, de autoria do Vereador Jucie Batista do Nascimento, aprovado em 08 de abril de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública Municipal o Clube de Atiradores, Caçadores e Colecionadores Itiquira de Formosa- CACCIF, CNPJ 18.118.569/0001-11.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 11 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.052, de 11 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01050",
+   "short": "Lei 1050/2025",
+   "title": "Lei nº 1.050, de 31 de março de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5709",
+   "first_law": "lei-2025-01050",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-31",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5709/1050-2025.pdf",
+     "sha256": "658ddfb1d6c8e3e4dcd77b7b22bf5ce8040cd523a18e9d8a889d3b0eff69eb58",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.050, de 31 de março de 2025.\n\"Dispõe sobre o reconhecimento da Feira da Moagem como patrimônio histórico, cultural e imaterial do município de Formosa-GO\".\nProjeto de Lei Ordinária n.º 56/25, de autoria do Vereador Luiz Fernando Spíndola Lêdo, aprovado em 18 de março de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida como Patrimônio Histórico, Cultural e Imaterial do Município de Formosa-GO a Feira da Moagem, realizada anualmente na cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Feira da Moagem tem como objetivo resgatar e preservar a história, a cultura e as tradições dos antepassados da população formosense, permitindo que as pessoas conheçam e pratiquem atividades que fazem parte da identidade local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Público Municipal, por meio dos órgãos competentes, poderá apoiar e incentivar a realização da Feira da Moagem, garantindo a sua continuidade e o fortalecimento de suas atividades culturais e históricas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 31 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.050, de 31 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01048",
+   "short": "Lei 1048/2025",
+   "title": "Lei nº 1.048, de 31 de março de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5707",
+   "first_law": "lei-2025-01048",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-31",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5707/1048-2025.pdf",
+     "sha256": "eaadf0339c0f13d149e86875c8c47a362f92da57a5581d708d73e2c037806d8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.048, de 31 de março de 2025.\n\"Autoriza aumento de quantitativo em cargo de Topógrafo que identifica, na Lei n.º 986, de 28 de junho de 2024, que \"Reformula o Plano de Cargos, Carreiras e Vencimentos dos Servidores Efetivos do quadro funcional do Poder Executivo do Município de Formosa-GO e dá outras providências\", na forma que especifica.\"\nProjeto de Lei Ordinária n.º 8/25, de autoria do Poder Executivo, aprovado em 18 de março de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada dentro da Lei Ordinária Municipal n.º 986, de 28 de junho de 2024, que reformula o Plano de Cargos, Carreiras e Vencimentos dos Servidores Efetivos do quadro funcional do Poder Executivo do município de Formosa, mais 01 (uma) vaga para o cargo de Topógrafo, visando atender a demanda relacionada ao cargo no Município de Formosa, passando o QUANTITATIVO na Denominação do Cargo de TOPÓGRAFO, disposto no ANEXO I - QUADRO DE CARGO DE PROVIMENTO EFETIVO, GRUPO OCUPACIONAL: OBRAS, para 3 (três) vagas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução da presente Lei correrão à conta da dotação orçamentária: 04.122.0111.2.325.3.1.90.11.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 31 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.048, de 31 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01032",
+   "short": "Lei 1032/2025",
+   "title": "Lei nº 1.032, de 3 de fevereiro de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5688",
+   "first_law": "lei-2025-01032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-03",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5688/1032-2025.pdf",
+     "sha256": "acece57f5eb442b580bae13fd35a66691590a15e1d4ac5d06087f28dbe13092f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.032, de 03 de fevereiro de 2025.\n\"Dispõe sobre a autorização ao Poder Executivo Municipal para desafetação de área de uso comum do povo e dá outras providências.\"\nProjeto de Lei Ordinária n.º 7/25, de autoria do Poder Executivo, aprovado em 03 de fevereiro de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetada a área abaixo discriminada passando a integrar a categoria dos bens dominicais do Município de Formosa, o seguinte bem imóvel localizado no Loteamento denominado Jardim Bela Vista, assim descrito:\nI - Rua 8, Jardim Bela Vista - Setor D, Formosa-GO, área total de 5.915,00 m², com as seguintes confrontações: frente de 64,29 m com a Rua 8, fundo de 64,29 m com a Rua 4, lado direito de 92,00 m com rua sem denominação e lado esquerdo de 92,00 m com rua sem denominação, devidamente registrada no Cartório de Registro de Imóveis de Formosa, sob matrícula eletrônica 026799.2.0076613-19.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 03 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.032, de 3 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-01027",
+   "short": "Lei 1027/2025",
+   "title": "Lei nº 1.027, de 17 de janeiro de 2025",
+   "url": "https://sapl.formosa.go.leg.br/norma/5670",
+   "first_law": "lei-2025-01027",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-17",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2025/5670/1027-2025.pdf",
+     "sha256": "dfc94538a06f30389ce49e0eeda36976575d4a882091c41b24f735139e2c2558",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 1.027, de 17 de janeiro de 2025.\nAltera dispositivos da Lei n.º 950, de 29 de fevereiro de 2024, que \"Regulamenta as funções gratificadas de agente de contratação, equipe de apoio e pregoeiro da comissão de contratação da Câmara Municipal de Formosa.\"\nProjeto de Lei Ordinária n.º 2/25, de autoria do Poder Legislativo, aprovado em 14 de janeiro de 2025.\nA PREFEITA MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera os incisos I, II e III do art. 8º da Lei n.º 950, de 29 de fevereiro de 2024, que \"Regulamenta as funções gratificadas de agente de contratação, equipe de apoio e pregoeiro da comissão de contratação da Câmara Municipal de Formosa\", que passam a vigorar com as seguintes redações:\n\"Art.8º.......................................................................................................................\nI - pregoeiro: R$ 1.493,10 (mil quatrocentos e noventa e três reais e dez centavos);\nII - agente de contratação: R$ 1.226,85 (mil duzentos e vinte e seis reais e oitenta e cinco centavos); e\nIII - membro da equipe de apoio da comissão de contratação: R$ 561,23 (quinhentos e sessenta e um reais e vinte e três centavos).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete da Prefeita, em 17 de janeiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.027, de 17 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

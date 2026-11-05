@@ -1,0 +1,570 @@
+{
+ "country": {
+  "code": "BR-GO-FORMOSA",
+  "name": "Formosa",
+  "slug": "brazil-formosa-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Formosa (SAPL)",
+   "email": "sapl@formosa.go.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Formosa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.formosa.go.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Formosa, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.formosa.go.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Formosa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.formosa.go.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-00970": {
+   "label": "Lei nº 970, de 25 de abril de 2024",
+   "title": "Dispõe sobre a implantação do \"Projeto Samuzinho\" na Rede Municipal de Educação no município de Formosa-GO.",
+   "kind": "law",
+   "enacted": "2024-04-25",
+   "published": "2024-04-25",
+   "url": "https://sapl.formosa.go.leg.br/norma/5362",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00969": {
+   "label": "Lei nº 969, de 25 de abril de 2024",
+   "title": "Dispõe sobre a inclusão do \"Dia Municipal da Proteção Animal e Combate ao Abandono\" no calendário de eventos do município de Formosa-GO.",
+   "kind": "law",
+   "enacted": "2024-04-25",
+   "published": "2024-04-25",
+   "url": "https://sapl.formosa.go.leg.br/norma/5361",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00968": {
+   "label": "Lei nº 968, de 25 de abril de 2024",
+   "title": "Dispõe sobre a instituição do mês \"Abril Laranja\", dedicado à prevenção da crueldade contra os animais no município de Formosa-GO.",
+   "kind": "law",
+   "enacted": "2024-04-25",
+   "published": "2024-04-25",
+   "url": "https://sapl.formosa.go.leg.br/norma/5360",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00966": {
+   "label": "Lei nº 966, de 25 de abril de 2024",
+   "title": "Institui o Programa de Apoio Psicológico a Pessoas em Tratamento Oncológico.",
+   "kind": "law",
+   "enacted": "2024-04-25",
+   "published": "2024-04-25",
+   "url": "https://sapl.formosa.go.leg.br/norma/5358",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00962": {
+   "label": "Lei nº 962, de 25 de abril de 2024",
+   "title": "Institui o Dia Municipal do DeMolay.",
+   "kind": "law",
+   "enacted": "2024-04-25",
+   "published": "2024-04-25",
+   "url": "https://sapl.formosa.go.leg.br/norma/5354",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00047": {
+   "label": "Lei Complementar nº 47, de 12 de abril de 2024",
+   "title": "Altera a Lei Complementar nº 11/12, de 18 de dezembro de 2012, que \"Estabelece o Estatuto da Guarda Municipal de Formosa, na forma que especifica e dá outras providências\", na forma que menciona.",
+   "kind": "law",
+   "enacted": "2024-04-12",
+   "published": "2024-04-12",
+   "url": "https://sapl.formosa.go.leg.br/norma/5352",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00958": {
+   "label": "Lei nº 958, de 15 de março de 2024",
+   "title": "Declara de Utilidade Pública Municipal o Instituto Cultural Minha Querida Formosa, Formosa - Goiás.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-15",
+   "url": "https://sapl.formosa.go.leg.br/norma/5335",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00956": {
+   "label": "Lei nº 956, de 15 de março de 2024",
+   "title": "Institui a conservação e classificação das Estradas Rurais do município aptas a receber manutenção pelo Poder Público.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-15",
+   "url": "https://sapl.formosa.go.leg.br/norma/5333",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00954": {
+   "label": "Lei nº 954, de 15 de março de 2024",
+   "title": "Declara de Utilidade Pública Municipal a Associação dos Pequenos Agricultores do P.A Morrinhos - APAM.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-15",
+   "url": "https://sapl.formosa.go.leg.br/norma/5331",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00953": {
+   "label": "Lei nº 953, de 15 de março de 2024",
+   "title": "Declara de Utilidade Pública Municipal a Associação Mãos que criam das Trabalhadoras e Trabalhadores do Projeto de Assentamento Barra I - AMCTTRAB.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-15",
+   "url": "https://sapl.formosa.go.leg.br/norma/5330",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-00952": {
+   "label": "Lei nº 952, de 15 de março de 2024",
+   "title": "Declara de Utilidade Pública Municipal a Associação dos Produtores Rurais do Projeto de Assentamento Florinda - APAFLOR.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-15",
+   "url": "https://sapl.formosa.go.leg.br/norma/5329",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-00970",
+   "short": "Lei 970/2024",
+   "title": "Lei nº 970, de 25 de abril de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5362",
+   "first_law": "lei-2024-00970",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-25",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5362/970-2024.pdf",
+     "sha256": "ad5bfd5af7ec20887d1351af2dc781d3052701b75ad17ca198964bf0898cbef5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 970, de 25 de abril de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Dispõe sobre a implantação do \"Projeto Samuzinho\" na Rede Municipal de Educação no município de Formosa - GO.\nProjeto de Lei Ordinária n.º 27/24, de autoria da Vereadora Cátia Rodrigues Silva, aprovado em 11 de abril de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado, no âmbito da Rede Municipal de Educação, o \"Projeto Samuzinho\", com o objetivo de conscientizar os alunos da Rede Pública Municipal de Ensino sobre o uso adequado dos serviços de urgência e emergência SAMU 192.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As escolas da Rede Municipal oferecerão aos alunos informações e orientações sobre como e quando utilizar os serviços de urgência e emergência SAMU 192, a fim de prevenir acidentes em casa, na escola ou em qualquer outro ambiente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A implantação e o desenvolvimento do Projeto Samuzinho nas escolas serão mediante parceria entre a Prefeitura, o Serviço de Atendimento Móvel de Urgência (SAMU), as Secretarias de Saúde e de Educação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As orientações ocorrerão através de aulas teóricas e práticas desenvolvidas por profissionais com comprovada experiência em atendimento emergencial.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 25 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 970, de 25 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00969",
+   "short": "Lei 969/2024",
+   "title": "Lei nº 969, de 25 de abril de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5361",
+   "first_law": "lei-2024-00969",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-25",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5361/969-2024.pdf",
+     "sha256": "80285cdf3047af71c89798392fd0ac77041756dc20e1770ad5e9579a8c1a81c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 969, de 25 de abril de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Dispõe sobre a inclusão do \"Dia Municipal da Proteção Animal e Combate ao Abandono\" no calendário de eventos do município de Formosa - GO.\nProjeto de Lei Ordinária n.º 33/24, de autoria da Vereador Valdson José da Silva, aprovado em 11 de abril de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no Calendário Oficial do Município, o \"Dia Municipal da Proteção Animal e Combate ao Abandono\", a ser comemorado anualmente no dia 04 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 25 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 969, de 25 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00968",
+   "short": "Lei 968/2024",
+   "title": "Lei nº 968, de 25 de abril de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5360",
+   "first_law": "lei-2024-00968",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-25",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5360/968-2024.pdf",
+     "sha256": "7912ddb0be300b1ffe934888f36ff70ceb740210b340648a3002af57fc94c858",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 968, de 25 de abril de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Dispõe sobre a instituição do mês \"Abril Laranja\", dedicado à prevenção da crueldade contra os animais no município de Formosa - GO.\nProjeto de Lei Ordinária n.º 35/24, de autoria do Vereador Valdson José da Silva, aprovado em 09 de abril de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica incluído no calendário de eventos oficial do Município o mês \"Abril Laranja\", dedicado à prevenção da crueldade contra animais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O mês Municipal \"Abril Laranja\" contará com ações educativas divulgadas especialmente nos meios de comunicação e com a afixação de cartazes e distribuição de folhetos em órgãos públicos, realização de eventos e palestras.\nParágrafo único. As ações serão desenvolvidas por meio da colaboração entre o Poder Público Municipal e a sociedade civil organizada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 25 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 968, de 25 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00966",
+   "short": "Lei 966/2024",
+   "title": "Lei nº 966, de 25 de abril de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5358",
+   "first_law": "lei-2024-00966",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-25",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5358/966-2024.pdf",
+     "sha256": "4b8d04183860272d404c07e574d3eb4787c6e094dd8ce12ddd17a8b19dbdd803",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 966, de 25 de abril de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Institui o Programa de Apoio Psicológico a Pessoas em Tratamento Oncológico.\nProjeto de Lei Ordinária n.º 37/24, de autoria do Vereador João Batista Cordeiro Mororo Junior, aprovado em 09 de abril de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Apoio Psicológico a Pessoas em Tratamento Oncológico na rede municipal de saúde de Formosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa tem como objetivo oferecer acompanhamento psicológico gratuito e especializado às pessoas em tratamento oncológico, visando promover o bem-estar emocional, a qualidade de vida e o suporte psicológico durante todo o processo de tratamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa será desenvolvido em parceria com as instituições de ensino superior que ofereçam o curso de graduação em psicologia, as quais disponibilizarão estagiários, conforme a grade curricular, para atuarem no atendimento psicológico aos pacientes nas Unidades Básicas de Saúde e na Policlínica municipal. Esses estagiários serão assistidos por uma preceptoria.\nParágrafo único. Os atendimentos psicológicos serão realizados também pelos profissionais de saúde mental - psicólogos - que já estão em exercício nas Unidades de Saúde municipais, sem a necessidade de contratação de novos profissionais, o que não acarretará ônus adicional ao município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Prefeitura Municipal de Formosa, por meio da Secretaria Municipal de Saúde, será responsável pela gestão e supervisão do Programa, cabendo-lhe prover mecanismos necessários para sua execução, tais como os espaços de acolhimento citados no artigo 3º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 25 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 966, de 25 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00962",
+   "short": "Lei 962/2024",
+   "title": "Lei nº 962, de 25 de abril de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5354",
+   "first_law": "lei-2024-00962",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-25",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5354/962-2024.pdf",
+     "sha256": "9c883c48bf059a2ab618654de52da1f6f58077dba1defeeb892fefceb24c99ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 962, de 25 de abril de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Institui o Dia Municipal do DeMolay.\nProjeto de Lei Ordinária n.º 16/24, de autoria da Vereadora Fernanda Martins de Lima, aprovado em 02 de abril de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui o Dia Municipal do DeMolay, a ser comemorado todo o dia 18 de março de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 25 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 962, de 25 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00047",
+   "short": "LC 47/2024",
+   "title": "Lei Complementar nº 47, de 12 de abril de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5352",
+   "first_law": "lc-2024-00047",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-12",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5352/lc_47-2024.pdf",
+     "sha256": "0f05bc5071e4e5828d9325fe1f36526152f53d38cf1d65c8293939ea728df7cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Complementar n.º 47, de 12 de abril de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Altera a Lei Complementar nº. 11/12, de 18 de dezembro de 2012, que \"Estabelece o Estatuto da Guarda Municipal de Formosa, na forma que especifica e dá outras providências\", na forma que menciona.\nProjeto de Lei Complementar n.º 7/24, de autoria do Poder Executivo, aprovado em 12 de abril de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar n.º 11/12, de 18 de dezembro de 2012, passa a vigorar com a seguinte redação:\n\"Art. 64 Na inscrição para o concurso público previsto no artigo antecedente, serão admitidos candidatos do sexo masculino e do sexo feminino, de conformidade com o número de vagas previamente fixado.\nParágrafo único. Para ocupação dos cargos da Guarda Civil Municipal fica estabelecido em 10% (dez por cento) o percentual mínimo para o sexo feminino\". (AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entrará em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 12 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 47, de 12 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00958",
+   "short": "Lei 958/2024",
+   "title": "Lei nº 958, de 15 de março de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5335",
+   "first_law": "lei-2024-00958",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5335/958-2024.pdf",
+     "sha256": "4209c1a1b8cf1fedb0ffb2f800655ecd6d028373c80333e56a6b6d9182339355",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 958, de 15 de março de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Declara de Utilidade Pública Municipal o Instituto Cultural Minha Querida Formosa, Formosa - Goiás.\nProjeto de Lei Ordinária n.º 1/24, de autoria do Vereador Wélio Antônio da Silva, aprovado em 12 de março de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública Municipal o Instituto Cultural Minha querida Formosa, Formosa - Goiás (CNPJ nº 39.272.685/0001-60), entidade sem fins lucrativos com atuação desde dezembro de 2022, tendo sido legalmente constituído em dezembro de 2022, sediada em Formosa - Goiás.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 958, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00956",
+   "short": "Lei 956/2024",
+   "title": "Lei nº 956, de 15 de março de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5333",
+   "first_law": "lei-2024-00956",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5333/956-2024.pdf",
+     "sha256": "f7b498b57af981c806a41d9b0db8956ab3d9daa02f3db8b856e69cc1890b8822",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 956, de 15 de março de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Institui a conservação e classificação das Estradas Rurais do município aptas a receber manutenção pelo Poder Público.\nProjeto de Lei Ordinária n.º 104/23, de autoria da Vereadora Simone Dias Ribeiro de Melo, aprovado em 12 de março de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui a conservação e classificação das Estradas Rurais do município aptas a receber manutenção pelo Poder Público.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins do disposto, serão atendidas, sem ônus, as estradas vicinais de uso comum, naturais ou pavimentadas, para acesso às localidades e para permitir a locomoção da população residente em zona rural, abrangendo:\nI - vias primárias, assim compreendidas as estradas principais destinadas a interligar localidades rurais à área urbana ou interligar as localidades, povoados e/ou distritos;\nII - vias secundárias, assim compreendidas as estradas que ramificam-se das vias primárias para permitir a interligação com as localidades, povoados e/ou distritos;\nIII - vias vicinais locais, assim compreendidas as que permitem a circulação dentro de um povoado ou distrito ou aquelas que derivam das vias secundárias permitindo o acesso a povoados, aglomerados residenciais ou pequenas comunidades rurais, desde que de uso comum, com servidão de passagem coletiva, seja ela de fato ou de direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Não serão atendidas pelo Poder Público as estradas ou vias destinadas a atender interesse exclusivamente individual ou a uma única propriedade, salvo a demonstração de que, ainda que aparentemente de interesse individual, a estrada ou via sirva para acesso ou locomoção de comunidades rurais isoladas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 956, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00954",
+   "short": "Lei 954/2024",
+   "title": "Lei nº 954, de 15 de março de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5331",
+   "first_law": "lei-2024-00954",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5331/954-2024.pdf",
+     "sha256": "f49dd67b2949dc1549aadd9dc35fae7d32748d6193b3023186f44e1e4308f35f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 954, de 15 de março de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Declara de Utilidade Pública Municipal a Associação dos Pequenos Agricultores do P.A Morrinhos - APAM Projeto de Lei Ordinária n.º 107/23, de autoria do Vereador Acinemar Gonçalves Costa, aprovado em 12 de março de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública Municipal a Associação dos Pequenos Agricultores do PA Morrinhos, entidade sem fins lucrativos, Formosa Goiás, CNPJ :14.239.700/0001-48.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 954, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00953",
+   "short": "Lei 953/2024",
+   "title": "Lei nº 953, de 15 de março de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5330",
+   "first_law": "lei-2024-00953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5330/953-2024.pdf",
+     "sha256": "06963c3e9e93a785bbb8957081ee9ea0fc4f7b488a300c49d054526fb187c4cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 953, de 15 de março de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Declara de Utilidade Pública Municipal de Mãos que criam das Trabalhadoras e Trabalhadores do Projeto de Assentamento Barra I - AMCTTRAB.\nProjeto de Lei Ordinária n.º 106/23, de autoria do Vereador Acinemar Gonçalves Costa, aprovado em 12 de março de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública Municipal a Associação Mãos que criam das Trabalhadoras e Trabalhadores do Projeto de Assentamento Barra I, entidade sem fins lucrativos, Formosa Goiás, CNPJ :20.552.821/0001-48.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 953, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-00952",
+   "short": "Lei 952/2024",
+   "title": "Lei nº 952, de 15 de março de 2024",
+   "url": "https://sapl.formosa.go.leg.br/norma/5329",
+   "first_law": "lei-2024-00952",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.formosa.go.leg.br/media/sapl/public/normajuridica/2024/5329/952-2024.pdf",
+     "sha256": "d2344efb07ed257af17e0ddd016a60d437b3ec6391230d7e6c8a369581947fc6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n.º 952, de 15 de março de 2024.\nPraça Rui Barbosa, 208 - Centro. CEP 73.801-220 - Formosa/GO Declara de Utilidade Pública Municipal a Associação dos Produtores Rurais do Projeto de Assentamento Florinda - APAFLOR.\nProjeto de Lei Ordinária n.º 105/23, de autoria do Vereador Acinemar Gonçalves Costa, aprovado em 12 de março de 2024.\nO PREFEITO MUNICIPAL DE FORMOSA, Estado de Goiás, no uso de suas atribuições legais, conferidas pela Constituição da República e Lei Municipal nº. 01/90, de 05 de abril de 1.990 - Lei Orgânica Municipal - LOM, faço saber que a Câmara Municipal de Formosa aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública Municipal a Associação dos Produtores Rurais do Projeto de Assentamento Florinda, sem fins lucrativos, Formosa Goiás, CNPJ :12.220.226/0001-87.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura Municipal de Formosa, Gabinete do Prefeito, em 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 952, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
